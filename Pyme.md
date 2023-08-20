@@ -1,4 +1,4 @@
-#Pequeña y Mediana Empresa (PYME)
+# Pequeña y Mediana Empresa (PYME)
 
 Una Pequeña y Mediana Empresa **(PYME)** es una categoría empresarial que hace referencia a un tipo de entidad económica y comercial caracterizada por su tamaño y alcance operativo. Aunque no existe una definición única y universalmente aceptada, las PYMEs comparten ciertas características comunes en términos de empleados, ingresos y activos. Generalmente, las PYMEs son más pequeñas en tamaño en comparación con las grandes corporaciones, pero cumplen un rol esencial en las economías locales y globales. Estas empresas contribuyen significativamente al empleo, la innovación y el crecimiento económico.
 
