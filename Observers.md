@@ -1,3 +1,4 @@
+# ¿Qué son?
 En programación, un **"observable"** se refiere a un patrón de diseño o una abstracción que se utiliza en programación reactiva y programación asíncrona. La programación reactiva se centra en manejar flujos de datos y eventos de manera eficiente y concisa. Un **"observable"** es una entidad que emite secuencias de eventos o valores a lo largo del tiempo, y los observadores pueden suscribirse a estos observables para recibir notificaciones cuando se produzcan eventos o cambios en los valores.
 
 # Caso de uso en el proyecto
