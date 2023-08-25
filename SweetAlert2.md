@@ -45,5 +45,5 @@ export class NotificationService {
 }
 ```
 
-Por medio de la función `fire()` de la librería es que creamos la alerta que se mostrará en el cliente de la aplicación. En cuanto esa función se llame desde un componente de Angular, se mostrará el mensaje correspondiente. Esta librería no solo permite lanzar alertas informativas, también se pueden crear alertas que esperen una respuesta del usuario, como alertas de confirmar cambios o incluso enviar datos como si fueran un formulario. Todo esto lo puedes checar en la [documentación oficial](https://sweetalert2.github.io/).
+Por medio de la función `fire()` de la librería es que creamos la alerta que se mostrará en el cliente de la aplicación. En cuanto esa función se llame desde un componente de Angular, se mostrará el mensaje correspondiente. Esta librería no solo permite lanzar alertas informativas, sino que también se pueden crear alertas que esperen una respuesta del usuario, como alertas de confirmar cambios o incluso enviar datos como si fueran un formulario. Todo esto lo puedes checar en la [documentación oficial](https://sweetalert2.github.io/).
 
