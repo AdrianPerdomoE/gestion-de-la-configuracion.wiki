@@ -3,7 +3,7 @@ SweetAlert2 es una librería de JavaScript que sirve para crear alertas y mensaj
 
 ![alertJS](https://github.com/AdrianPerdomoE/gestion-de-la-configuracion/assets/88862376/4e8125d3-01c5-42bc-b64a-572a86894574)
 
-Estas alertas cumplen su función. Sin embargo, no brindan una buena experiencia de usuario, y, para aprovechar todos los recursos que nos aporta usar librerías y frameworks modernos para desarrollar aplicaciones web, podemos usar una librería como SweetAlert2 hacer que nuestras aplicaciones sean mucho mejores en todos los sentidos. Una alerta usando SweetAlert2 luce así:
+Estas alertas cumplen su función. Sin embargo, no brindan una buena experiencia de usuario, y, para aprovechar todos los recursos que nos aporta usar librerías y frameworks modernos para desarrollar aplicaciones web, podemos usar una librería como SweetAlert2 y hacer que nuestras aplicaciones sean mucho mejores en todos los sentidos. Una alerta usando SweetAlert2 luce así:
 
 ![alertSA2](https://github.com/AdrianPerdomoE/gestion-de-la-configuracion/assets/88862376/f84e901e-8330-495e-9f4f-c6a2a15934d7)
 
