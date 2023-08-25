@@ -28,6 +28,9 @@ import Swal, { SweetAlertIcon } from 'sweetalert2';
 Como en el archivo que se muestra en el enlace anterior, supongamos que hemos creado un servicio en Angular que va a mostrar las notificaciones dentro de la aplicación. Entonces definimos el servicio `NotificationService` y creamos una función dentro de él llamada `sendAlert()` que va a recibir el tipo de ícono de la alerta, el título y el mensaje que mostrará:
 
 ```ts
+import { Injectable } from '@angular/core';
+import Swal, { SweetAlertIcon } from 'sweetalert2';
+
 @Injectable({
   providedIn: 'root'
 })
